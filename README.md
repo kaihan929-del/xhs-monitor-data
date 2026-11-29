@@ -15,6 +15,7 @@
   "account": 2,
   "nickname": "账号昵称",
   "xhsId": "小红书号",
+  "avatarUrl": "头像图片链接（可选，没有就删掉这一行）",
   "dmUnread": 0,
   "dmNew": 0,
   "conversations": [{ "name": "会话名", "unread": 0 }],
@@ -32,4 +33,5 @@
 
 - `dmNew` / `newComments` / `newLikes` / `newFollows` 只放**本次检查真正新出现**的内容；没有就写 0 / 空数组。第一次写入（建立基线）时一律为空。
 - `checkedAt` 用北京时间，每次同步必须更新。
+- `avatarUrl` 可选：账号头像图片链接，有就填，没有就不写这个字段（总看板会用编号圆圈占位）。
 - 只写通知明细和计数，**绝不写私信正文**；**绝不把 GitHub 令牌写进本仓库任何文件**。
